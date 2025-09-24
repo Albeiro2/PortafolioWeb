@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+</head>
+    <body>
+
+    <div th:fragment="projects">
+        <!-- Projects Section-->
+        <section class="py-5" >
+            <div class="container px-5 mb-5">
+                <div class="text-center mb-5">
+                    <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Projects</span></h1>
+                </div>
+                <div class="row gx-5 justify-content-center">
+                    <div class="col-lg-11 col-xl-9 col-xxl-8">
+                        <!-- Project Card 1-->
+                        <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+                            <div class="card-body p-0">
+                                <div class="p-5">
+                                    <!-- Texto -->
+                                    <h2 class="fw-bolder">Software de facturación</h2>
+                                    <p>
+                                        Este proyecto es un sistema de facturación desarrollado con Spring Boot, React y MySQL.
+                                        Cuenta con login mediante Spring Security (autenticación por token), un rol de administrador
+                                        para gestionar productos y usuarios, y un rol de usuario para realizar compras y consultar su historial.
+                                        Se utilizan los servicios de AWS para cargar las imágenes.
+                                        Repositorio ()->
+                                        <a href="https://github.com/Albeiro2/BillingSoftware-AlbeiroBaena.git" target="_blank">Click Aqui</a>
+                                    </p>
+                                </div>
+
+                                <!-- Imágenes debajo del texto -->
+                                <div class="d-flex flex-column" style="gap: 1rem; padding: 0 2rem 2rem 2rem;">
+                                    <img src="assets/images/cart.png" alt="Principal"
+                                         class="rounded shadow"
+                                         style="max-width: 100%; height: auto; object-fit: contain;" />
+
+                                    <img src="assets/images/items.png" alt="..."
+                                         class="rounded shadow"
+                                         style="max-width: 90%; height: auto; object-fit: contain; margin-left: 1rem;" />
+
+                                    <img src="assets/images/order.png" alt="..."
+                                         class="rounded shadow"
+                                         style="max-width: 85%; height: auto; object-fit: contain; margin-left: 2rem;" />
+
+                                    <img src="assets/images/login.png" alt="..."
+                                         class="rounded shadow"
+                                         style="max-width: 80%; height: auto; object-fit: contain; margin-left: 3rem;" />
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Project Card 2-->
+                        <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+                            <div class="card-body p-0">
+                                <div class="p-5">
+                                    <!-- Texto -->
+                                    <h2 class="fw-bolder">Software de Delivery</h2>
+                                    <p>
+                                        Este proyecto es un sistema de delivery desarrollado con Spring Boot, React y MongoDB.
+                                        Incluye login y registro con Spring Security (autenticación por token),
+                                        con una interfaz para administradores (gestión de platos) y otra para usuarios (carrito y pedidos).
+                                        Se utilizan los servicios de AWS para cargar las imágenes.
+                                        Repositorio ()->
+                                        <a href="https://github.com/Albeiro2/Delivery-Software.git" target="_blank">Click Aqui</a>
+                                    </p>
+                                </div>
+
+                                <!-- Imágenes debajo del texto -->
+                                <div class="d-flex flex-column" style="gap: 1rem; padding: 0 2rem 2rem 2rem;">
+                                    <img src="assets/images/cart2.png" alt="Principal"
+                                         class="rounded shadow"
+                                         style="max-width: 100%; height: auto; object-fit: contain;" />
+
+                                    <img src="assets/images/login2.png" alt="..."
+                                         class="rounded shadow"
+                                         style="max-width: 90%; height: auto; object-fit: contain; margin-left: 1rem;" />
+
+                                    <img src="assets/images/order2.png" alt="..."
+                                         class="rounded shadow"
+                                         style="max-width: 85%; height: auto; object-fit: contain; margin-left: 2rem;" />
+
+                                    <img src="assets/images/register.png" alt="..."
+                                         class="rounded shadow"
+                                         style="max-width: 80%; height: auto; object-fit: contain; margin-left: 3rem;" />
+
+                                    <img src="assets/images/seleccion.png" alt="..."
+                                         class="rounded shadow"
+                                         style="max-width: 75%; height: auto; object-fit: contain; margin-left: 4rem;" />
+                                </div>
+                            </div>
+                        </div>
+                        <!-- -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Call to action section-->
+        <section class="py-5 bg-gradient-primary-to-secondary text-white">
+            <div class="container px-5 my-5">
+                <div class="text-center">
+                    <h2 class="display-4 fw-bolder mb-4">Déjame mostrarte de lo que soy capaz</h2>
+                </div>
+            </div>
+        </section>
+    </div>
+    </body>
+</html>
